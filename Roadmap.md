@@ -58,8 +58,8 @@
 ## Release History
 
 - **tui-v0**  
-  - [코드 보기](../../tree/tui-v0/tui/blessed-app.mjs)  
-  - [태그 페이지](../../releases/tag/tui-v0)  
+  - [코드 보기](https://github.com/neisii/chatgpt-cli/blob/tui-v0/tui/blessed-app.mjs)  
+  - [태그 페이지](https://github.com/neisii/chatgpt-cli/releases/tag/tui-v0)  
   - 최초 blessed 기반 TUI 도입  
     - Help: F1, Ctrl+/ 토글
     - Save: Ctrl+O 기본 저장, Ctrl+P 파일명 지정 저장
