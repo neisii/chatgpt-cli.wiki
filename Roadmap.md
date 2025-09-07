@@ -53,3 +53,15 @@
 - [ ] 화살표키로 커서 이동 및 중간 수정 가능
 - [ ] History 스크롤/복사 가능 여부
 - [ ] Help/Quit 단축키 정상 동작
+
+
+## Release History
+
+- **tui-v0**  
+  - [코드 보기](../../tree/tui-v0/tui/blessed-app.mjs)  
+  - [태그 페이지](../../releases/tag/tui-v0)  
+  - 최초 blessed 기반 TUI 도입  
+    - Help: F1, Ctrl+/ 토글
+    - Save: Ctrl+O 기본 저장, Ctrl+P 파일명 지정 저장
+    - Time: Ctrl+T 시스템 시간 주입 On/Off
+    - Key Debug: Ctrl+K 키 입력 오버레이
